@@ -1,0 +1,478 @@
+{
+  "SIH-intelligent-land-record-digitalization-and-validation-System": {
+    "title": "Bhoomi — Land Record Validation",
+    "blurb": "Smart India Hackathon system that digitises land records, stores them in SQLite and runs validation checks on submitted documents before they are accepted into the register.",
+    "category": "vision",
+    "tags": [
+      "Python",
+      "Flask",
+      "SQLite",
+      "Validation"
+    ],
+    "featured": true,
+    "poster": "records"
+  },
+  "lead-score-flask": {
+    "title": "Lead Score Engine",
+    "blurb": "Flask app that scores incoming Facebook leads and ranks them, so the sales team calls the hottest prospect first. Models, sync job and UI kept in one repo.",
+    "category": "vision",
+    "tags": [
+      "Python",
+      "Flask",
+      "SQLAlchemy",
+      "ML"
+    ],
+    "featured": true,
+    "poster": "leads"
+  },
+  "jarvis1.0": {
+    "title": "Jarvis — Voice Assistant",
+    "blurb": "A Flask assistant with a login screen, OpenAI-backed replies, voice commands, a camera feed and a YouTube music library — all inside one dark dashboard.",
+    "category": "web",
+    "tags": [
+      "Flask",
+      "OpenAI",
+      "JavaScript"
+    ],
+    "featured": true,
+    "poster": "rings"
+  },
+  "Code-main": {
+    "title": "Jarvis v2 — Assistant Rewrite",
+    "blurb": "The grown-up Jarvis: session auth, modular camera and music modules, and templates split out from the app logic.",
+    "category": "web",
+    "tags": [
+      "Flask",
+      "OpenAI",
+      "Python"
+    ]
+  },
+  "code": {
+    "title": "Jarvis — Early Prototype",
+    "blurb": "The first cut of the assistant, kept for the record: a single Flask file, a login route and a hand-written music library.",
+    "category": "web",
+    "tags": [
+      "Flask",
+      "Python"
+    ]
+  },
+  "PRO-C107-OBJECT-DETECTION-AND-TRACKING": {
+    "title": "Object Detection & Tracking",
+    "blurb": "A detector running over a volleyball match video, drawing bounding boxes and keeping a stable ID on each tracked object from frame to frame.",
+    "category": "vision",
+    "tags": [
+      "Python",
+      "OpenCV",
+      "Tracking"
+    ],
+    "featured": true,
+    "poster": "track"
+  },
+  "PRO-C-110": {
+    "title": "Hand Gesture Classifier",
+    "blurb": "Webcam frames fed into a Keras model to classify hand gestures in real time, with OpenCV handling capture and overlay.",
+    "category": "vision",
+    "tags": [
+      "Python",
+      "TensorFlow",
+      "Keras",
+      "OpenCV"
+    ]
+  },
+  "PRO-C109-TAKING-SCREENSHOT-USING-GESTURES": {
+    "title": "Screenshot by Gesture",
+    "blurb": "Watches the webcam for a specific hand gesture and grabs a screenshot the instant it is recognised.",
+    "category": "vision",
+    "tags": [
+      "Python",
+      "OpenCV",
+      "Automation"
+    ]
+  },
+  "PRO-C108-LIKE-AND-DISLIKE-GESTURES": {
+    "title": "Like & Dislike Gestures",
+    "blurb": "Counts thumbs-up and thumbs-down gestures from a live camera and keeps a running tally on the frame.",
+    "category": "vision",
+    "tags": [
+      "Python",
+      "OpenCV"
+    ]
+  },
+  "PRO-C106-DETECT-THE-PEDESTRIAN": {
+    "title": "Pedestrian Detection",
+    "blurb": "HOG descriptor and linear SVM pipeline that finds people walking through a video and boxes each one.",
+    "category": "vision",
+    "tags": [
+      "Python",
+      "OpenCV",
+      "HOG"
+    ]
+  },
+  "PRO-C105-VIDEO-ALBUM": {
+    "title": "Image-to-Video Album",
+    "blurb": "Reads a folder of photos, resizes them and writes the whole set out as a single AVI album with OpenCV's VideoWriter.",
+    "category": "tool",
+    "tags": [
+      "Python",
+      "OpenCV",
+      "Files"
+    ]
+  },
+  "PRO-C104-NAME-THE-PLANETS": {
+    "title": "Name the Planets",
+    "blurb": "Labels every planet on a solar-system image with OpenCV's putText — an early exercise in drawing annotations onto frames.",
+    "category": "vision",
+    "tags": [
+      "Python",
+      "OpenCV"
+    ]
+  },
+  "PRO-C103-WATCH-FILE-SYSTEM-EVENTS": {
+    "title": "File System Watcher",
+    "blurb": "Watchdog script that logs every file created, moved or deleted inside a directory as it happens.",
+    "category": "tool",
+    "tags": [
+      "Python",
+      "watchdog"
+    ]
+  },
+  "PRO-C102-AUTOMATE-FILE-SEGREGATION": {
+    "title": "Auto File Segregation",
+    "blurb": "Walks a cluttered folder and moves each file into a subfolder named after its extension, so downloads stop piling up.",
+    "category": "tool",
+    "tags": [
+      "Python",
+      "os",
+      "shutil"
+    ]
+  },
+  "Spectagramc-88": {
+    "title": "Spectagram",
+    "blurb": "An Instagram-style React Native app: feed screen, post cards, tab navigation and image assets wired through a component tree.",
+    "category": "web",
+    "tags": [
+      "React Native",
+      "JavaScript",
+      "Mobile"
+    ]
+  },
+  "spectagram-stage-8": {
+    "title": "Spectagram — Stage 8",
+    "blurb": "The stage-8 build of Spectagram, with the navigation stack and screen structure refined from the earlier pass.",
+    "category": "web",
+    "tags": [
+      "React Native",
+      "JavaScript"
+    ]
+  },
+  "todo-list": {
+    "title": "Todo List App",
+    "blurb": "React Native todo app with add, complete and delete flows, local state and a clean mobile layout.",
+    "category": "web",
+    "tags": [
+      "React Native",
+      "Expo",
+      "JavaScript"
+    ]
+  },
+  "Calculator.js": {
+    "title": "Calculator",
+    "blurb": "A working calculator in vanilla HTML and JavaScript — my first real taste of DOM events and state.",
+    "category": "web",
+    "tags": [
+      "HTML",
+      "JavaScript"
+    ]
+  },
+  "js.DIGITAL-WATCH": {
+    "title": "Digital Watch",
+    "blurb": "A live digital clock in plain HTML, CSS and JavaScript, with the time updated every second.",
+    "category": "web",
+    "tags": [
+      "JavaScript",
+      "CSS"
+    ]
+  },
+  "PRO-C50-TUTORIAL-HUB---2": {
+    "title": "Tutorial Hub",
+    "blurb": "A two-page static site for a coding tutorial hub, hand-built with HTML and CSS including the illustrated hero scene.",
+    "category": "web",
+    "tags": [
+      "HTML",
+      "CSS"
+    ]
+  },
+  "PRO-C-21": {
+    "title": "Dustbin Toss",
+    "blurb": "Matter.js physics game: launch a paper ball from a swinging rope and land it in the dustbin — gravity, constraints and collisions all in play.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Matter.js",
+      "Physics"
+    ]
+  },
+  "class31": {
+    "title": "Rope Physics Sandbox",
+    "blurb": "Matter.js experiment with constraints and composites — a rope swinging under gravity, built to understand how chains of bodies behave.",
+    "category": "game",
+    "tags": [
+      "Matter.js",
+      "Physics"
+    ]
+  },
+  "class23-cannonBall": {
+    "title": "Cannon Ball",
+    "blurb": "An early p5.play experiment built around projectile motion: aim, fire and watch the arc.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play"
+    ]
+  },
+  "trex-class14": {
+    "title": "T-Rex Runner",
+    "blurb": "A Chrome-dino style endless runner — jump the obstacles while the ground scrolls past.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Sprites"
+    ]
+  },
+  "PRO-C14": {
+    "title": "Sprite Stage — C14",
+    "blurb": "A p5.play stage built on sprites, collision checks and a score counter.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play"
+    ]
+  },
+  "Pro-c-16": {
+    "title": "Sprite Stage — C16",
+    "blurb": "Another p5.play stage from the early curriculum, experimenting with sprite movement and animation frames.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play"
+    ]
+  },
+  "PRO-C-15-": {
+    "title": "Sprite Stage — C15",
+    "blurb": "Sprite-based scene with keyboard input and simple object interaction.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play"
+    ]
+  },
+  "Proc17": {
+    "title": "Physics Stage — 17",
+    "blurb": "Experiment in motion and collision detection, part of the run of p5 stages.",
+    "category": "game",
+    "tags": [
+      "p5.js"
+    ]
+  },
+  "proc18": {
+    "title": "Animation Stage — 18",
+    "blurb": "Animation and timing experiment: background scrolling, sprite loops and frame control.",
+    "category": "game",
+    "tags": [
+      "p5.js"
+    ]
+  },
+  "PRO-9-Change-in-BackGround": {
+    "title": "Background Swap",
+    "blurb": "Swaps the scene background between frames — early image handling and animation practice.",
+    "category": "game",
+    "tags": [
+      "p5.js"
+    ]
+  },
+  "PRO-C10-TRAVELING-IN-SHIP": {
+    "title": "Travelling in a Ship",
+    "blurb": "Scrolling side-view ship journey with parallax water, drifting clouds and a sprite that keeps moving forward.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Parallax"
+    ]
+  },
+  "PRO-C20-ASTRONAUT-S-DAILY-ROUTINE": {
+    "title": "Astronaut's Daily Routine",
+    "blurb": "An illustrated sequence that walks through an astronaut's day, animated frame by frame with canvas drawings.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Animation"
+    ]
+  },
+  "PRO-C22-EPIC-ARCHERY-STAGE-1": {
+    "title": "Epic Archery — Stage 1",
+    "blurb": "Stage 1 of the archery series: a bow, an arrow and the first target, with angle and power driven by keyboard input.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play",
+      "Game loop"
+    ]
+  },
+  "PRO-C-23-EPIC-ARCHERY-STAGE-2-": {
+    "title": "Epic Archery — Stage 2",
+    "blurb": "Stage 2 adds the archer sprite, animated bow-draw states and a target that reacts to being hit.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play",
+      "Animation"
+    ]
+  },
+  "PRO-C28-EPIC-ARCHERY-STAGE-7": {
+    "title": "Epic Archery — Stage 7",
+    "blurb": "The final archery stage: tougher targets, a scoreboard and the full archer animation set on top of the original mechanic.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play",
+      "CSS"
+    ]
+  },
+  "PRO-C31-CRUSH-THE-ZOMBIE-3": {
+    "title": "Crush the Zombie 3",
+    "blurb": "Zombie-themed p5.play game with sprite collisions, health tracking and a wave counter.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play"
+    ]
+  },
+  "PRO-C32-BLOWER-PIPE": {
+    "title": "Blower Pipe",
+    "blurb": "A gust of air pushes objects through a pipe — Matter.js forces, collisions and a bit of chaos.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Matter.js",
+      "Physics"
+    ]
+  },
+  "PRO-C39-KANGAROO-IN-THE-JUNGLE-2": {
+    "title": "Kangaroo in the Jungle",
+    "blurb": "Endless-runner kangaroo hopping through a jungle, with parallax backgrounds and hand-cut sprite animation.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Sprites"
+    ]
+  },
+  "PRO-C41-FRUIT-COLLECTOR---DEBUG---2": {
+    "title": "Fruit Collector",
+    "blurb": "Collect the falling fruit while dodging the bad ones — a debugging exercise in collision groups and score logic.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Collisions"
+    ]
+  },
+  "PRO-C42-SHOOTING-RANGE": {
+    "title": "Shooting Range",
+    "blurb": "p5.play shooting range with moving targets, shot detection and a score that climbs per hit.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play"
+    ]
+  },
+  "PRO-C43-TREASURE-HUNT": {
+    "title": "Treasure Hunt",
+    "blurb": "Grid-based treasure hunt with hidden rewards and a move counter that keeps you honest.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Grid logic"
+    ]
+  },
+  "PROC-11-LETS-RUN-JAXON": {
+    "title": "Let's Run Jaxon",
+    "blurb": "Infinite runner built on p5.play: a scrolling path, a two-frame run cycle, coins to collect and bombs to dodge.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play",
+      "Endless runner"
+    ]
+  },
+  "PROC-33-FEED-THE-BUNNY--LEVEL-UP-": {
+    "title": "Feed the Bunny — Level Up",
+    "blurb": "Level-up version of Feed the Bunny: a hungrier rabbit, faster food and a score that ramps with every stage.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "p5.play"
+    ]
+  },
+  "PRO-C-12-FEED-THE-RABBIT": {
+    "title": "Feed the Rabbit",
+    "blurb": "Mouse-controlled feeding game — move the food around and keep the rabbit fed before the timer runs out.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Mouse input"
+    ]
+  },
+  "PRO-C-13-BALLOON-BUSTER-1": {
+    "title": "Balloon Buster",
+    "blurb": "Pop falling balloons before they reach the ground, with a live score and a miss counter.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Score loop"
+    ]
+  },
+  "PRO-C74-E-RIDE-STAGE-7": {
+    "title": "E-Ride — Stage 7",
+    "blurb": "An electric-bike journey game: scrolling road, obstacles to dodge and speed that builds as you go.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Endless runner"
+    ]
+  },
+  "PRO-C75-E-RIDE-STAGE-8": {
+    "title": "E-Ride — Stage 8",
+    "blurb": "The final E-Ride stage, with tighter obstacle timing and a finish line worth reaching.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Endless runner"
+    ]
+  },
+  "PRO-C80-STELLAR-STAGE-5": {
+    "title": "Stellar — Stage 5",
+    "blurb": "Space-themed game stage with a ship, asteroid fields and drift physics across a starfield.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Physics"
+    ]
+  },
+  "SonamWangchukBooster": {
+    "title": "Sonam Wangchuk Booster",
+    "blurb": "An interactive p5 scene — a greenhouse with fans, sun rays and a control panel you can switch on and off.",
+    "category": "game",
+    "tags": [
+      "p5.js",
+      "Interactive"
+    ]
+  },
+  "proc-2-PDF-Merger": {
+    "title": "PDF Merger",
+    "blurb": "Takes two PDFs and writes out one merged file — a small Python utility built on PyPDF2.",
+    "category": "tool",
+    "tags": [
+      "Python",
+      "PyPDF2"
+    ]
+  }
+}
