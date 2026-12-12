@@ -1,0 +1,158 @@
+{
+  "updated": "2026-12-12T10:35:04.001Z",
+  "source": "GitHub traffic API (14-day sliding window, merged into history)",
+  "owner": "aadirajran03",
+  "reposTracked": 53,
+  "days": {
+    "2026-11-29": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 10,
+      "cloneUniques": 6
+    },
+    "2026-11-30": {
+      "views": 1,
+      "uniques": 1,
+      "clones": 9,
+      "cloneUniques": 9
+    },
+    "2026-12-01": {
+      "views": 1,
+      "uniques": 1,
+      "clones": 10,
+      "cloneUniques": 10
+    },
+    "2026-12-02": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 5,
+      "cloneUniques": 5
+    },
+    "2026-12-03": {
+      "views": 1,
+      "uniques": 1,
+      "clones": 3,
+      "cloneUniques": 3
+    },
+    "2026-12-04": {
+      "views": 1,
+      "uniques": 1,
+      "clones": 2,
+      "cloneUniques": 2
+    },
+    "2026-12-05": {
+      "views": 1,
+      "uniques": 1,
+      "clones": 16,
+      "cloneUniques": 16
+    },
+    "2026-12-06": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 24,
+      "cloneUniques": 24
+    },
+    "2026-12-07": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 19,
+      "cloneUniques": 19
+    },
+    "2026-12-08": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 13,
+      "cloneUniques": 13
+    },
+    "2026-12-09": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 22,
+      "cloneUniques": 22
+    },
+    "2026-12-10": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 13,
+      "cloneUniques": 13
+    },
+    "2026-12-11": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 50,
+      "cloneUniques": 50
+    },
+    "2026-12-12": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 0,
+      "cloneUniques": 0
+    },
+    "2026-11-28": {
+      "views": 0,
+      "uniques": 0,
+      "clones": 2,
+      "cloneUniques": 2
+    }
+  },
+  "repos": [
+    {
+      "repo": "PRO-C105-VIDEO-ALBUM",
+      "views": 1,
+      "uniques": 1,
+      "clones": 7,
+      "url": "https://github.com/aadirajran03/PRO-C105-VIDEO-ALBUM"
+    },
+    {
+      "repo": "PRO-C74-E-RIDE-STAGE-7",
+      "views": 1,
+      "uniques": 1,
+      "clones": 6,
+      "url": "https://github.com/aadirajran03/PRO-C74-E-RIDE-STAGE-7"
+    },
+    {
+      "repo": "PRO-C22-EPIC-ARCHERY-STAGE-1",
+      "views": 1,
+      "uniques": 1,
+      "clones": 2,
+      "url": "https://github.com/aadirajran03/PRO-C22-EPIC-ARCHERY-STAGE-1"
+    },
+    {
+      "repo": "PRO-C-12-FEED-THE-RABBIT",
+      "views": 1,
+      "uniques": 1,
+      "clones": 2,
+      "url": "https://github.com/aadirajran03/PRO-C-12-FEED-THE-RABBIT"
+    },
+    {
+      "repo": "pro-c16",
+      "views": 1,
+      "uniques": 1,
+      "clones": 3,
+      "url": "https://github.com/aadirajran03/pro-c16"
+    }
+  ],
+  "referrers": [],
+  "paths": [
+    {
+      "path": "/aadirajran03/PRO-C105-VIDEO-ALBUM",
+      "count": 1
+    },
+    {
+      "path": "/aadirajran03/PRO-C74-E-RIDE-STAGE-7",
+      "count": 1
+    },
+    {
+      "path": "/aadirajran03/PRO-C22-EPIC-ARCHERY-STAGE-1",
+      "count": 1
+    },
+    {
+      "path": "/aadirajran03/PRO-C-12-FEED-THE-RABBIT",
+      "count": 1
+    },
+    {
+      "path": "/aadirajran03/pro-c16",
+      "count": 1
+    }
+  ]
+}

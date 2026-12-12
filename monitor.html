@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Traffic & analytics — Aadi Ranpise</title>
+<meta name="description" content="Live visitor numbers for Aadi Ranpise: daily site visits, GitHub repository views and unique visitors, clones and top referrers, updated from GitHub's traffic API." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="author" content="Aadi Ranpise" />
+<link rel="canonical" href="https://aadirajran03.github.io/monitor.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Traffic & analytics — Aadi Ranpise" />
+<meta property="og:description" content="Live visitor numbers for Aadi Ranpise: daily site visits, GitHub repository views and unique visitors, clones and top referrers, updated from GitHub's traffic API." />
+<meta property="og:url" content="https://aadirajran03.github.io/monitor.html" />
+<meta property="og:image" content="https://aadirajran03.github.io/assets/img/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Traffic & analytics — Aadi Ranpise" />
+<meta name="twitter:description" content="Live visitor numbers for Aadi Ranpise: daily site visits, GitHub repository views and unique visitors, clones and top referrers, updated from GitHub's traffic API." />
+<meta name="twitter:image" content="https://aadirajran03.github.io/assets/img/og.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://aadirajran03.github.io/monitor.html",
+      "url": "https://aadirajran03.github.io/monitor.html",
+      "name": "Traffic & analytics — Aadi Ranpise",
+      "description": "Live visitor numbers for Aadi Ranpise: daily site visits, GitHub repository views and unique visitors, clones and top referrers, updated from GitHub's traffic API.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://aadirajran03.github.io/#website"
+      },
+      "about": {
+        "@id": "https://aadirajran03.github.io/#person"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Portfolio",
+            "item": "https://aadirajran03.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Traffic",
+            "item": "https://aadirajran03.github.io/monitor.html"
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=Sora:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/app.css" />
+<link rel="stylesheet" href="assets/css/monitor.css" />
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grid-lines" aria-hidden="true"></div>
+
+<header class="nav stuck">
+  <a class="brand" href="index.html" aria-label="Aadi Ranpise — home">
+    <span class="mark" aria-hidden="true">A</span>
+    <span>Traffic<span style="color:var(--faint)">.monitor</span></span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="index.html">Portfolio</a>
+    <a href="https://github.com/aadirajran03/aadirajran03.github.io" target="_blank" rel="noopener">Repository</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn" id="theme" type="button" aria-label="Toggle color theme">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+    </button>
+    <button class="btn btn-ghost" id="refresh" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 3v6h-6"/></svg>
+      Refresh
+    </button>
+  </div>
+</header>
+
+<main class="shell mon">
+  <section class="mon-head">
+    <div class="kicker">Live numbers</div>
+    <h1>Who's visiting.</h1>
+    <p class="mon-sub">Site visits are counted on every page load of the portfolio. Repository views come straight from GitHub's own traffic API, which only the owner can read. <span id="updated">Loading…</span></p>
+  </section>
+
+  <section class="kpis" aria-label="Key numbers">
+    <div class="kpi">
+      <span>Today</span>
+      <b id="k-today">–</b>
+      <small>site visits</small>
+    </div>
+    <div class="kpi">
+      <span>Yesterday</span>
+      <b id="k-yesterday">–</b>
+      <small>site visits</small>
+    </div>
+    <div class="kpi">
+      <span>Last 7 days</span>
+      <b id="k-week">–</b>
+      <small>site visits</small>
+    </div>
+    <div class="kpi">
+      <span>All time</span>
+      <b id="k-total">–</b>
+      <small>site visits</small>
+    </div>
+    <div class="kpi">
+      <span>Repo views</span>
+      <b id="k-repo">–</b>
+      <small>last 14 days</small>
+    </div>
+    <div class="kpi">
+      <span>Unique visitors</span>
+      <b id="k-unique">–</b>
+      <small>repo, last 14 days</small>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Daily visits</h2>
+      <div class="legend">
+        <span><i style="background:linear-gradient(180deg,#a78bfa,#6366f1)"></i> site</span>
+        <span><i style="background:linear-gradient(180deg,#22d3ee,#0891b2)"></i> repo views</span>
+      </div>
+    </div>
+    <div id="chart" class="chart" role="img" aria-label="Bar chart of daily visits over the last 14 days"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Day by day</h2>
+      <span class="panel-note">Last 14 days</span>
+    </div>
+    <div class="table-wrap">
+      <table class="mon-table">
+        <thead>
+          <tr><th>Date</th><th>Site visits</th><th>Repo views</th><th>Repo uniques</th><th>Clones</th></tr>
+        </thead>
+        <tbody id="rows">
+          <tr><td colspan="5" class="loading">Loading data…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Repositories people opened</h2>
+      <span class="panel-note">views · last 14 days</span>
+    </div>
+    <div class="table-wrap">
+      <table class="mon-table">
+        <thead><tr><th>Repository</th><th>Views</th><th>Unique</th><th>Clones</th></tr></thead>
+        <tbody id="repo-rows"><tr><td colspan="4" class="loading">Loading…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Where visitors come from</h2>
+      <span class="panel-note">referrers · last 14 days</span>
+    </div>
+    <ul class="ref-list" id="referrers"><li class="loading">Loading…</li></ul>
+  </section>
+
+  <section class="notes">
+    <h2>How this is measured</h2>
+    <ul>
+      <li><strong>Site visits</strong> — a counter fires once per browser session on the portfolio page and stores only an integer per day. No cookies, no IP addresses, no personal data.</li>
+      <li><strong>Repo views and uniques</strong> — GitHub's traffic API. It keeps 14 days of history, so a scheduled GitHub Action archives one snapshot every day into <code>data/traffic.json</code> and this page reads that file.</li>
+      <li><strong>Not measurable</strong> — views of your GitHub profile page (<code>github.com/aadirajran03</code>). GitHub shows that number to nobody, including you, and there is no API for it.</li>
+    </ul>
+    <p class="mon-foot"><a class="link-arrow" href="index.html">Back to the portfolio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </section>
+</main>
+
+<script src="assets/js/monitor.js" defer></script>
+</body>
+</html>

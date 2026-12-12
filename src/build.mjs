@@ -294,10 +294,48 @@ const html = readFileSync(join(root, 'src/index.template.html'), 'utf8')
   .replace('__SNAPSHOT__', JSON.stringify(snapshot));
 
 writeFileSync(join(root, 'index.html'), html);
+
+/* ------------------------------------------------------- traffic monitor */
+const monitorUrl = SITE_URL + 'monitor.html';
+const monitorTitle = `Traffic & analytics — ${DISPLAY_NAME}`;
+const monitorDesc = `Live visitor numbers for ${DISPLAY_NAME}: daily site visits, GitHub repository views and unique visitors, clones and top referrers, updated from GitHub's traffic API.`;
+const monitorJsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': monitorUrl,
+      url: monitorUrl,
+      name: monitorTitle,
+      description: monitorDesc,
+      inLanguage: 'en',
+      isPartOf: { '@id': SITE_URL + '#website' },
+      about: { '@id': SITE_URL + '#person' },
+      breadcrumb: {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Portfolio', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Traffic', item: monitorUrl }
+        ]
+      }
+    }
+  ]
+}, null, 2);
+
+const monitorHtml = readFileSync(join(root, 'src/monitor.html'), 'utf8')
+  .replaceAll('__TITLE__', monitorTitle)
+  .replaceAll('__DESC__', monitorDesc)
+  .replaceAll('__URL__', monitorUrl)
+  .replaceAll('__OG__', SITE_URL + 'assets/img/og.png')
+  .replace('__JSONLD__', monitorJsonLd);
+writeFileSync(join(root, 'monitor.html'), monitorHtml);
+
 writeFileSync(join(root, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}sitemap.xml\n`);
+const today = new Date().toISOString().slice(0, 10);
 writeFileSync(join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>${SITE_URL}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>${SITE_URL}</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>${monitorUrl}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 </urlset>
 `);
 writeFileSync(join(root, '.nojekyll'), '');

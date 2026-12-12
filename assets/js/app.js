@@ -416,6 +416,23 @@
     if (added) toast(added + ' new ' + (added === 1 ? 'repository' : 'repositories') + ' added from GitHub');
   }
 
+
+  /* ------------------------------------------------- site visit beacon */
+  /* One integer per browser per day, no cookies, no identifiers. If the
+     counter service is unreachable the page behaves exactly as before. */
+  function countVisit() {
+    var base = 'https://abacus.jasoncameron.dev/hit/aadirajran03-portfolio/';
+    try {
+      var now = new Date();
+      var stamp = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      if (localStorage.getItem('pv-day') === stamp) return;
+      localStorage.setItem('pv-day', stamp);
+      if (!window.fetch) return;
+      fetch(base + 'site-' + stamp, { mode: 'cors', credentials: 'omit' }).catch(function () {});
+      fetch(base + 'site-total', { mode: 'cors', credentials: 'omit' }).catch(function () {});
+    } catch (e) {}
+  }
+
   /* ------------------------------------------------------------- boot */
   readUrl();
   render(false);
@@ -424,4 +441,5 @@
   marquees();
   skills();
   liveSync();
+  countVisit();
 })();
