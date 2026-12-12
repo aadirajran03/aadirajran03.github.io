@@ -1,55 +1,96 @@
-# Aadi Ranpise — portfolio
+<div align="center">
 
-A single-page, animated portfolio for **Aadi Ranpise** ([@aadirajran03](https://github.com/aadirajran03)).
-Every project card is real: titles and copy live in `src/curated.json`, while the
-page also pulls the live repository list from the GitHub API on each visit, so new
-pushes appear without a rebuild.
+# Aadi Ranpise — Portfolio
 
-**Live site:** https://aadirajran03.github.io/
+**A dynamic, animated portfolio that reads my GitHub repositories live.**
 
-## What's inside
+[![Live site](https://img.shields.io/badge/live-aadirajran03.github.io-8b5cf6?style=for-the-badge&labelColor=0b0e16)](https://aadirajran03.github.io/)
+[![Repositories](https://img.shields.io/badge/projects-49-22d3ee?style=for-the-badge&labelColor=0b0e16)](https://aadirajran03.github.io/#projects)
+[![GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-a3e635?style=for-the-badge&labelColor=0b0e16)](https://pages.github.com/)
+
+</div>
+
+![Portfolio preview](assets/img/preview.jpg)
+
+---
+
+## What this is
+
+A single-page portfolio for **Aadi Ranpise** ([@aadirajran03](https://github.com/aadirajran03)) that presents 49 real
+repositories — computer-vision tools in Python, Flask services, React Native apps and p5.js games.
+
+Two things make it different from a static template:
+
+1. **It is genuinely dynamic.** Every visit re-fetches the GitHub API, refreshes stars and
+   push dates, and appends any repository that did not exist at build time — so pushing new
+   code updates the site without a redeploy.
+2. **The screenshots are real.** Thirteen of the projects were cloned, rendered in headless
+   Chrome and captured, so the cards show the actual archery game, ship game, tutorial hub and
+   greenhouse scene instead of stock art. Projects with no UI get generated SVG poster art
+   derived from their own repository name.
+
+## Features
+
+- Animated hero: drifting aurora, staggered headline reveal, typewriter roles, count-up stats,
+  a live GitHub terminal card, orbit ring and shortcut chips
+- Scroll-reveal, cursor spotlight on cards, scroll progress bar, active-section navigation
+- Search (`/` to focus), category filters with live counts, sort by newest or A–Z, shareable
+  `?q=`/`?f=` URLs
+- Light and dark themes with system preference detection and persistence
+- Fully responsive down to 390px (verified with CDP device emulation — zero horizontal overflow)
+- `prefers-reduced-motion` respected everywhere
+- SEO: canonical URL, Open Graph + Twitter cards with a generated 1200×630 image,
+  JSON-LD (`Person`, `WebSite`, `CollectionPage` + project `ItemList`), `sitemap.xml`,
+  `robots.txt`, IndexNow key, and every project card present in the served HTML so crawlers
+  do not depend on JavaScript
+- No frameworks, no build dependencies, no tracking scripts
+
+## Stack
+
+Vanilla HTML, CSS and JavaScript. Node.js is used only for the build and tooling scripts.
+
+## Structure
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Generated page — crawlable markup with every project rendered server-side |
-| `assets/css/app.css` | Design system, layout, animation (from `src/styles.css`) |
-| `assets/js/app.js` | Runtime: theme, typing, counters, reveal, search/filter, live GitHub sync |
+| `index.html` | Generated page — full markup, all projects rendered statically |
+| `assets/css/app.css` | Design system, layout and animation (source: `src/styles.css`) |
+| `assets/js/app.js` | Theme, typing, counters, reveal, search/filter, live GitHub sync |
 | `assets/js/render.js` | Card renderer shared by the build step and the browser |
-| `assets/img/shots/` | Real screenshots captured from the projects themselves |
-| `assets/img/og.png` | 1200×630 social preview |
+| `assets/img/shots/` | Screenshots captured from the projects themselves |
+| `assets/img/og.png` | 1200×630 social preview used by Open Graph |
 | `src/build.mjs` | Build: snapshot + curated copy → `index.html`, `sitemap.xml`, `robots.txt` |
-| `src/curated.json` | Hand-written titles, summaries, tags and categories per repo |
+| `src/curated.json` | Hand-written title, summary, tags and category for each repository |
 | `src/repos.snapshot.json` | GitHub repository snapshot used at build time |
 | `src/shots.mjs` | Headless-Chrome screenshot capture for repos with an `index.html` |
-| `src/mobile.mjs` | 390px CDP emulation check for layout overflow |
+| `src/mobile.mjs` | CDP device emulation check for layout overflow |
 
 ## Build
 
 ```bash
-node src/build.mjs                  # regenerate index.html, sitemap, robots
+node src/build.mjs                        # regenerate index.html, sitemap.xml, robots.txt
 node src/build.mjs https://example.com/   # ...with a different canonical URL
 ```
 
-No dependencies, no bundler. Refresh the GitHub snapshot with:
+Refresh the GitHub snapshot, then rebuild:
 
 ```bash
 curl -s "https://api.github.com/users/aadirajran03/repos?per_page=100&sort=pushed" \
-  -o src/repos.snapshot.json && node src/build.mjs
+  -o src/repos.snapshot.json
+node src/build.mjs
 ```
 
-## Search visibility
+Capture screenshots for any newly added HTML project:
 
-The page ships `robots.txt`, `sitemap.xml`, canonical + Open Graph tags and
-JSON-LD (`Person`, `WebSite`, `CollectionPage` with an `ItemList` of projects), and
-every project card exists in the HTML before JavaScript runs. Submit
-`https://aadirajran03.github.io/sitemap.xml` in Google Search Console to get indexed
-under searches for the name.
+```bash
+node src/shots.mjs path/to/cloned/repos assets/img/shots
+```
 
 ## Deploy
 
-GitHub Pages from the repository root (`.nojekyll` included): Settings → Pages →
-Source `Deploy from a branch` → `main` / `/ (root)`.
+Hosted on GitHub Pages from the repository root — `.nojekyll` is included so the `assets`
+folder is served as-is. Settings → Pages → Source: `Deploy from a branch` → `main` / `/ (root)`.
 
 ## License
 
-Content and screenshots © Aadi Ranpise. Code is free to learn from.
+Screenshots and written content © Aadi Ranpise. The code is free to learn from.
